@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <title>Privacy Policy — 2048³</title>
+    <link rel="canonical" href="https://canop3n3r.github.io/cube-2048-site/privacy.html" />
+    <link rel="icon" href="data:," />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #000000;
+        --panel: #141414;
+        --text: #ffffff;
+        --muted: #b3b3b3;
+        --border: #292929;
+      }
+      *, *::before, *::after { box-sizing: border-box; border-radius: 0; }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        font-family: "Space Grotesk", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        padding: max(24px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
+          max(32px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+      }
+      header, main { max-width: 44rem; margin: 0 auto; }
+      header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+      nav { display: flex; gap: 20px; flex-wrap: wrap; }
+      main {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        padding: clamp(22px, 5vw, 44px);
+        overflow-wrap: anywhere;
+      }
+      a { color: var(--text); text-underline-offset: 0.2em; }
+      a:hover { color: #cccccc; }
+      a:focus-visible { outline: 2px solid #ffffff; outline-offset: 4px; }
+      .wordmark {
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 1.5rem;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+      }
+      nav a, .meta, .eyebrow, .button {
+        font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+      }
+      h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin: 0 0 0.5rem; letter-spacing: -0.02em; line-height: 1.15; }
+      .meta { color: var(--muted); margin-bottom: 2rem; font-variant-numeric: tabular-nums; }
+      h2 { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.1em; margin: 2rem 0 0.6rem; }
+      p, li { font-size: 1rem; }
+      ul { padding-left: 1.2rem; }
+      .card {
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: var(--bg);
+        padding: 0.4rem 1.1rem;
+        margin: 1rem 0;
+      }
+      .card p { margin: 0.8rem 0; }
+      .landing { display: grid; place-items: center; padding-top: max(24px, env(safe-area-inset-top)); }
+      .landing main { width: 100%; min-height: min(70dvh, 32rem); display: flex; flex-direction: column; justify-content: center; }
+      .eyebrow { color: var(--muted); margin: 0 0 2rem; }
+      .eyebrow::before { content: ""; display: inline-block; width: 7px; height: 7px; background: #ff1a1a; margin-right: 0.75rem; vertical-align: middle; }
+      .landing h1 { font-size: clamp(4.5rem, 20vw, 9rem); letter-spacing: -0.06em; line-height: 1; margin: 0 0 1.5rem; color: #ffffff; }
+      .landing .announcement { font-size: clamp(1.15rem, 3vw, 1.5rem); margin: 0; }
+      .landing .tagline { color: var(--muted); margin: 0.75rem 0 0; }
+      .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+      .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; text-decoration: none; border: 1px solid transparent; }
+      .primary { background: #ffffff; color: #000000; }
+      .primary:hover { background: #cccccc; color: #000000; }
+      .secondary { background: #3a3a3a; color: #ffffff; }
+      .secondary:hover { background: #292929; color: #ffffff; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="wordmark" href="./index.html">2048³</a>
+      <nav aria-label="Site">
+        <a href="./privacy.html">Privacy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="meta">2048³ · Last updated January 1, 2027 (America/Chicago)</p>
+      <p>
+        2048³ is an offline-first puzzle game. We designed it so you can play without creating an
+        account and without sending gameplay data to us.
+      </p>
+      <h2>What we collect</h2>
+      <p><strong>Nothing from our servers.</strong> The app does not include third-party analytics, advertising SDKs, or crash reporters that phone home.</p>
+      <ul>
+        <li>Game progress (board, score, undo, best score, lifetime stats) is stored only on your device using local storage / app sandbox storage.</li>
+        <li>Optional platform services (App Store, Google Play, Steam) may process purchase or distribution data under <em>their</em> privacy policies — that is outside this app’s control.</li>
+      </ul>
+      <h2>Network use</h2>
+      <p>
+        The native and desktop builds are built to run fully offline after install.
+        This informational website is hosted on GitHub Pages and does not call external CDNs
+        for fonts or scripts. GitHub may process standard request information, such as your IP
+        address, when you visit this website. See the
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
+      </p>
+      <h2>Children</h2>
+      <p>2048³ does not knowingly collect personal information from anyone, including children under 13.</p>
+      <h2>Contact</h2>
+      <p>
+        Questions about this policy:
+        <a href="mailto:canop3n3r@users.noreply.github.com">canop3n3r@users.noreply.github.com</a>
+        ·
+        <a href="./support.html">Support page</a>
+      </p>
+    </main>
+  </body>
+</html>
